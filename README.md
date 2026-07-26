@@ -1,17 +1,58 @@
-# city_hunter
+# City Hunter
 
-City Hunter game by Daynix Studio
+A 2D side-scrolling action platformer shooter built with Flutter and the Flame game engine. Run, jump, and shoot your way through 40 challenging levels across four unique worlds.
+
+## Features
+
+- 40 action-packed levels with increasing difficulty
+- 4 unique worlds: Desert, City, Forest, and Night Town
+- 5 unlockable guns: Pistol, SMG, Rifle, Shotgun, and Sniper
+- Gun Shop to buy and equip weapons using coins earned in-game
+- Enemies positioned on rooftops and ground that fire back
+- Double jump and platforming across gaps and buildings
+- On-screen mini-map showing enemy positions
+- Level progression with unlock system and replay support
+- Offline high-score and progress saving
+- Background music and sound effects with settings toggles
+
+## Highlights
+
+- 100% offline gameplay, no internet required
+- Simple on-screen controls: move, jump, and fire
+- Landscape orientation with immersive full-screen mode
+- Custom app icon and splash screen
+- Dark, modern game UI
+
+## Tech Stack
+
+- Flutter (Dart)
+- Flame game engine
+- shared_preferences for local storage
+- audioplayers for music and sound effects
+- flutter_launcher_icons and flutter_native_splash
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+​```bash
+# Clone the repository
+git clone https://github.com/M-danish05/city-hunter.git
 
-A few resources to get you started if this is your first Flutter project:
+# Navigate into the project
+cd city-hunter
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+# Get dependencies
+flutter pub get
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Run on a connected device
+flutter run
+​```
+
+## Developer
+
+Muhammad Danish — [@M-danish05](https://github.com/M-danish05)
+
+## Developed By
+
+Daynix Studio — [daynixstudio.com](https://daynixstudio.com)
+
+© 2026 Daynix Studio
